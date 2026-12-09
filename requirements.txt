@@ -18,7 +18,7 @@ certifi==2026.10.23
     #   sentry-sdk
 charset-normalizer==3.4.9
     # via requests
-django==5.2.18
+django==5.2.20
     # via
     #   -r requirements.in
     #   django-csp
