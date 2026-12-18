@@ -56,3 +56,4 @@ RUN             rm -rf /pip-packages/src \
 
 # expat must be upgraded after .build-deps removal; see alpine#15709
 RUN             apk add --upgrade expat krb5-libs zlib libssl3 libcrypto3 sqlite-libs
+RUN             apk upgrade --no-cache busybox --repository=https://dl-cdn.alpinelinux.org/alpine/v3.25/main
